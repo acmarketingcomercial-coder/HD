@@ -7,7 +7,7 @@ Trabalhe apenas nesta branch/projeto. Não misture materiais de outros clientes 
 - assets/Imagem_B.webp: 516×387, 18.080 bytes. Igreja vista de longe, praça, carro branco e estabelecimentos.
 - assets/A-003_JVX_Logo_Oficial.png: 1080×1080 RGBA, 282.544 bytes. Assinatura original, não redesenhar, recolorir, vetorizar, deformar nem separar anel e letras.
 - assets/Narracao_JVX_Desafio_IA_Aline_Mota_Oficial.mp3: 1.300.071 bytes, MP3 mono 44,1 kHz, duração 80,195875 s. Voz Aline Mota — Urgent and Firm, ElevenLabs. Não gerar outra voz nem alterar timbre, ritmo, pitch ou palavras. Permite-se inserir intervalo de desafio e ajustar ganho/EQ não destrutivamente, preservando a gravação.
-Resposta de produção: A = gerada por IA, B = fotografia real; a aprovação do briefing foi interpretada como confirmação dessa correspondência. Não inferir autenticidade por pixels, não inventar EXIF ou autoria. Antes de publicação, obter confirmação explícita da origem/rotulagem e direitos das duas imagens; se houver divergência, bloquear publicação e reportar. A IA e a fotografia devem ser exibidas nas proporções originais, sem gerar detalhes, retocar ou diferenciar tratamento.
+Resposta de produção: A = gerada por IA, B = fotografia real; correspondência confirmada explicitamente pelo usuário em 01/12/2026. Não inferir autenticidade por pixels, não inventar EXIF ou autoria. Antes de publicação, verificar os direitos de uso das duas imagens e preservar a rotulagem já confirmada; se houver divergência, bloquear publicação e reportar. A IA e a fotografia devem ser exibidas nas proporções originais, sem gerar detalhes, retocar ou diferenciar tratamento.
 
 ## 2. Roteiro narrado — copy bloqueada
 Uma dessas imagens foi fotografada aqui em Coluna. A outra mostra algo que nunca aconteceu.
@@ -66,7 +66,7 @@ Crie projeto Remotion + React + TypeScript independente nesta branch. Instale ve
 MP4 H.264 yuv420p BT.709 1080×1920 30 fps, AAC estéreo 48 kHz, faststart, CRF ~17–20 como ponto de partida, duração derivada dos cues, áudio sem corte. QA obrigatório do MP4 realmente renderizado, não só do código:
 - Originalidade dos quatro assets, checksums, Poppins efetiva, logo original sem alteração.
 - Conferir palavras da narração e correspondência do roteiro, sem aceleração nem cortes indevidos; cinco segundos reais de desafio após a instrução.
-- Comparação A/B equilibrada, rótulos constantes, nenhuma pista antecipada; resposta A IA / B real somente após 150 frames; validar origem antes de liberar.
+- Comparação A/B equilibrada, rótulos constantes, nenhuma pista antecipada; resposta A IA / B real somente após 150 frames; conferir a correspondência com os arquivos originais antes de liberar.
 - Revisar frames de todas as cenas e transições, contagem 5–1 e quadro de revelação, margens/reels UI, legibilidade, ortografia, realismo, ritmo, ausência de elementos proibidos.
 - Capa e encerramento sem spoiler; sem manchete falsa concreta, pessoas reais acusadas, números inventados ou claims técnicos indevidos.
 - Ouvir o master, verificar sincronia, true peak, loudness, inteligibilidade, clipping; checar direitos de voz, imagens, fontes, música e SFX. Se não conseguir ouvir ou confirmar direitos, marcar pendência, nunca simular aprovação.
