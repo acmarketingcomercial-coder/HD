@@ -1,17 +1,7 @@
 node_modules/
-out/
-dist/
-build/
-.tmp/
 .cache/
-*.log
+.remotion/
+output/
 .env
 .env.*
 !.env.example
-.DS_Store
-coverage/
-*.mp4
-*.mov
-*.zip
-# Áudios licenciados e aprovados podem ser incluídos em assets/ (ou Git LFS).
-# Não ignorar mp3/wav globalmente, pois são insumos necessários para sincronização.
