@@ -1,12 +1,12 @@
-# CLAUDE CODE — AC MOTION STUDIO | GEB APAC
-Escopo ativo exclusivo desta branch: Reel documental da Gonçalves e Borges Sociedade de Advogados sobre transferência para APACs. O projeto anterior da AC Marketing permanece no main e seus docs e composições legadas não devem orientar a identidade desta peça.
+# CLAUDE CODE — AC MOTION STUDIO | GEB TEMPO PROCESSUAL
+Escopo ativo exclusivo desta branch: GEB-TEMPO-20261207, Reel sobre prazos e tempo de espera no processo civil. A direção de arte e o roteiro V1 estão aprovados; o piloto exige validação antes do render completo.
 
-## Leitura e execução obrigatórias
-1. Leia integralmente docs/GEB_APAC_PRODUCAO.md: especificação autossuficiente, roteiro V7 aprovado, direção, storyboard, fontes, áudio, segurança, assets, QA e gates.
-2. Leia package.json e inspecione src/ e scripts/ sem apagar o piloto anterior.
-3. Importe o pacote local de assets entregue pelo responsável para assets/geb-apac/ (ignorado pelo Git). Valide SHA256, direitos e correspondência da narração ao roteiro antes de animar. Não invente arquivos ou timestamps.
-4. Use as skills instaladas adequadas (Remotion, Motion Design, Sound Effects) e ferramentas de áudio/QA disponíveis. Apresente styleframes e prévia de 8–12s com ambas as aberturas; aguarde aprovação explícita antes do render integral.
-5. Preserve o roteiro aprovado e a identidade da GeB. Não apresente decisão individual, resultado processual, dados de clientes ou advogado sintético. Validação jurídica e direitos de uso obrigatórios antes da publicação.
+## Fonte de verdade e execução
+1. Leia integralmente docs/GEB_TEMPO_PROCESSUAL_PRODUCAO.md. Contém briefing, copy bloqueada, fontes jurídicas, storyboard, coreografia cinética, sound design, ativos, gates e QA. O projeto APAC e os documentos AC antigos são históricos, não instruções desta peça.
+2. Confirme branch feat/geb-tempo-processual-reel, git status, package.json, src e scripts. Preserve os projetos existentes. Não presumir que código final do APAC está no GitHub.
+3. Extraia o pacote local GEB_Tempo_Processual_Ativos.zip na raiz do clone; valide manifesto, SHA256, alinhamento da narração com roteiro e direitos. Não inventar timestamps, arquivos, fontes ou imagem de advogado.
+4. Use skills pertinentes instaladas (Remotion, Motion Design, Sound Effects) conforme a necessidade. Priorize continuidade cinética, movimento com intenção, transferência de foco, contrastes e pausas legíveis; não repetir estética/layout do APAC.
+5. Entregue styleframes e piloto curto com som e QA; aguarde aprovação para render integral. Não publicar sem revisão jurídica e direitos.
 
 ## Governança
-HD é público. Manter áudio, fotos, músicas, fontes, renders, documentos sensíveis e arquivos temporários fora do Git; verificar staging antes de commit. Sem GitHub Actions, merge, force-push, publicação ou deploy sem autorização. Trabalhar nesta branch, sem alterar main nem outros repositórios. Documentar bloqueios e QA. Não aplicar paleta/avatares da antiga campanha AC a esta tarefa.
+HD é público. Áudio, logos, imagens pessoais, arquivos de fontes, trilha, mídia restrita e masters ficam locais. Não incluir documentos de processos, mesmo anonimizados. Nenhum merge, force-push, GitHub Actions ou deploy. Não alterar main, APAC ou outro repositório. Se push falhar, preservar commit local e bundle, não insistir. Não gastar tokens com auditorias/pesquisas redundantes; registrar estado e pendências reais.
