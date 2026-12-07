@@ -13,6 +13,7 @@ coverage/
 *.mp4
 *.mov
 *.zip
-# Assets da produção GeB são mantidos localmente: HD é público.
+# HD é público. Assets GeB exclusivamente locais.
 assets/geb-apac/
-# Não commitar áudio bruto, fontes, documentos de caso ou stems fora da pasta local.
+assets/geb-tempo-processual/
+# Não commitar narração, fotos, fontes, stems, documentos de casos ou mídia restrita.
