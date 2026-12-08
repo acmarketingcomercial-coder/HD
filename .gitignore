@@ -15,3 +15,10 @@ coverage/
 *.zip
 # Áudios licenciados e aprovados podem ser incluídos em assets/ (ou Git LFS).
 # Não ignorar mp3/wav globalmente, pois são insumos necessários para sincronização.
+
+# JVX local production media (public repo)
+/assets/jvx/audio/
+/assets/jvx/brand/
+/assets/jvx/reference/
+/public/jvx/
+/out/
