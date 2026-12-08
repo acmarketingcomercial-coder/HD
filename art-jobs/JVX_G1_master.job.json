@@ -1,0 +1,14 @@
+{
+  "job_id": "jvx-g1-master-001",
+  "stage": "master",
+  "provider": "Google Gemini API (generativelanguage.googleapis.com), auth via Segredos de Rede",
+  "model": "gemini-3-pro-image",
+  "imageSize": "2K",
+  "aspectRatio": "3:4",
+  "prompt_file": "art-jobs/JVX_G1_master_prompt.txt",
+  "images": [],
+  "out": "assets/jvx/art/_raw/master_v1.png",
+  "maxUsd": 2.0,
+  "maxRequests": 5,
+  "authorization": {"paid_generation": true, "external_asset_transfer": "somente imagens geradas neste projeto; sem logo, referencia, audio", "max_cost_usd": 2.0, "max_requests": 5, "by": "usuario, Gate 1 (2026-12-08)"}
+}

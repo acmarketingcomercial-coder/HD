@@ -28,3 +28,4 @@ coverage/
 /assets/jvx/art/**/*.ora
 /assets/jvx/art/**/*.webp
 /assets/jvx/art/**/*.svg
+/assets/jvx/art/_raw/

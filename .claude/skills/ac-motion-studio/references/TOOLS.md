@@ -10,6 +10,11 @@ Escolha uma ferramenta de imagem por vez. Priorize provedor já contratado, aces
 | Remotion + FFmpeg/ffprobe | composição, render e áudio | versões locais e licenças validadas |
 Não instalar MCP de terceiros desconhecidos ou executar scripts encontrados na web sem verificar origem, código e autorização. Não alterar allowlists, settings de segurança ou rede para contornar bloqueio. Em sessão cloud, acesso a rede, repositórios, segredos e armazenamento pode diferir do desktop; testar e registrar.
 
+## Gemini via Segredos de Rede (homologado em 2026-12-08, JVX)
+- `GET /v1beta/models` → 200 sem variável de ambiente (proxy autentica). Imagem: `gemini-3-pro-image` (Nano Banana Pro, `generateContent`), também `gemini-3.1-flash-image`, `gemini-2.5-flash-image`, `gemini-nano-banana-2.1`. IDs do MCP ElevenCreative ≠ IDs da API direta: sempre listar.
+- Pedido: `generationConfig.responseModalities:["IMAGE"]`, `imageConfig:{aspectRatio,imageSize:"2K"}`. A API **pode devolver JPEG** mesmo pedindo PNG e **não entrega alpha**: usar fundo liso + recorte local (ou pedir transmissão de transparência só se o modelo suportar). 2K 3:4 → 1792×2400.
+- Custo (ESTIMATIVA, fontes secundárias; página oficial ai.google.dev inacessível pelo proxy do ambiente): ≈ US$0,134 por imagem 1K/2K, US$0,24 4K, + ~US$0,001 por imagem de entrada. Consumo efetivo não vem na resposta (só tokens: 1120 tokens de imagem em 2K).
+
 ## Protocolo de homologação do gerador
 1. Descobrir conectores e variáveis apenas por presença; nunca imprimir valores. Consultar documentação atual. Confirmar método oficial, autorização para referência original e custo máximo em moeda/billing.
 2. Preparar um pedido local (template IMAGE_JOB.json): prompt, referências, tamanho, finalidade, output e limite. Sem anexar logo ao modelo, sem nomes pessoais, sem ativos de outros clientes. Não transmitir a referência externa sem autorização de uso e envio.
