@@ -1,0 +1,10 @@
+# Estratégia para redes sociais
+Identificar público, objetivo (alcance, compartilhamento, salvamento, contato, relacionamento), formato, restrições do cliente e prova disponível. Usar Insights reais quando autorizados, distinguir orgânico/pago, idade de publicação, tamanho de amostra e denominador. Tratar padrões como hipóteses; não prometer viralização. Conteúdos excessivamente publicitários ou roteirizados podem perder naturalidade.
+## Estrutura narrativa
+0–2s: quebra de padrão visual ou sonora, conflito, contraste, situação concreta. Sem vinheta, saudação ou logo longa.
+Loop aberto específico: pergunta com resposta demonstrável, teste ou decisão; não clique enganoso. Aprofundamento com fonte, números, prazos, situação ou comparação real quando houver. Voz humana e espontânea, uma ideia por trecho. Revelações progressivas, mudança visual motivada, pausa para perceber. Payoff que muda a compreensão inicial, idealmente compartilhável. Pergunta final genuína ou CTA adequado; não forçar comentário.
+Marca integrada na história como fonte, personagem ou serviço pertinente, não slogan colocado à força. Se objetivo for humor ou emoção, respeitar a história; não explicar a piada. Conteúdo jurídico exige normas e fontes vigentes, linguagem clara e regras éticas do cliente; não extrapolar esse requisito a nichos não jurídicos.
+## Legendas
+Complementar, não repetir integralmente o vídeo. Primeira frase relevante, linguagem cotidiana, contexto útil, CTA coerente; hashtags somente se fizer sentido. Em carrossel, uma ideia por slide e progressão. Estático: mensagem única.
+## Teste
+Avaliar primeiro frame e 2s, taxa de abandono inicial, tempo médio, compartilhamentos/alcance, salvamentos/alcance conforme objetivo; comparar janelas iguais (72h/7d quando disponíveis). Não confundir visualizações com pessoas. Guardar observação e hipótese.

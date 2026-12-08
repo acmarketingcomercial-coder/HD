@@ -1,0 +1,27 @@
+{
+  "job_id": "example-only",
+  "stage": "master|pose|background|prop",
+  "provider": "pending",
+  "model": "verify-current",
+  "authorization": {
+    "paid_generation": false,
+    "external_asset_transfer": false,
+    "max_cost": null,
+    "currency": null,
+    "max_requests": 0
+  },
+  "prompt": "Describe original illustration, scene, style, action and invariants",
+  "references": [],
+  "output": {
+    "path": "local-art/master.png",
+    "format": "png",
+    "background": "transparent-if-supported",
+    "size": "verify-provider"
+  },
+  "qa": {
+    "status": "PLANEJADO",
+    "sha256": null,
+    "inspection": null,
+    "cost_actual": null
+  }
+}

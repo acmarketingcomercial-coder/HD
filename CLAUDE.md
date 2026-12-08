@@ -1,3 +1,7 @@
 # AC Motion Studio — tarefa ativa Internet JVX
 A tarefa ativa substitui a missão anterior; leia `docs/jvx/PRODUCAO.md` integralmente e `assets/jvx/manifest.json`. O conceito é aprovado: pai e filho, cartoon 2D autoral, Reel “Quem gasta mais internet nessa casa?”. Áudio real é soberano. Os documentos, assets e StoryPilot antigos AC/G&B são legado e não devem ser usados na produção JVX. Não dependa de histórico de chat.
 Faça preflight dos assets locais, crie branch feat/jvx-family-wifi-2d, preserve alterações alheias, implemente composição JVXFamilyWifi e execute QA e render de primeira versão revisável conforme spec. Não invente logo, áudio, texto, fatos, assets ou testes. Não publique nem faça merge automático. Repositório público: não commit binários da pasta assets/jvx/audio, brand, reference, public/jvx, outputs ou segredos. Sem força, sem reset destrutivo.
+
+
+## Atualização Art-First — 2026-12-08
+A missão imediata é a homologação da ferramenta de arte e dos personagens, não a renderização integral. Leia `docs/jvx/ART_FIRST.md` e `docs/jvx/RUN_JVX.md` e invoque a skill `/ac-motion-studio`. As novas instruções prevalecem sobre a missão de renderizar antes dos gates; o Claude pode orquestrar arte via ferramenta especializada autorizada. Não usar `src/jvx/prototype-rejected/`. Não enviar mídia a terceiros, gastar créditos, fazer push, merge ou publicar sem autorização. `main` e checkpoint devem ser preservados.
