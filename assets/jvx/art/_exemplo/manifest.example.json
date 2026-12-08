@@ -1,0 +1,13 @@
+{
+  "character": "pai", "version": 2, "status": "PENDENTE_ARTE", "stagePxPerArtPx": 0.5,
+  "poses": {
+    "pai_bronca_apontando": {
+      "file": "poses/pai_bronca.png", "size": [2400, 3200], "anchor": [1200, 3150], "facing": "left", "scenes": ["S01"], "speaks": true,
+      "overlays": [
+        {"id": "boca", "role": "mouth", "size": [420, 300], "offset": [900, 700], "z": 5,
+         "variants": {"rest": "mouths/bronca_rest.png", "A": "mouths/bronca_A.png", "E": "mouths/bronca_E.png", "O": "mouths/bronca_O.png", "MBP": "mouths/bronca_MBP.png", "sorriso": "mouths/bronca_sorriso.png"}},
+        {"id": "braco_apontando", "role": "arm", "size": [1100, 900], "offset": [300, 1200], "pivot": [980, 120], "z": 3, "file": "arms/pai_braco_aponta.png"}
+      ]
+    }
+  }
+}

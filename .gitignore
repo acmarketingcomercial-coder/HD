@@ -22,3 +22,9 @@ coverage/
 /assets/jvx/reference/
 /public/jvx/
 /out/
+# JVX arte de personagens importada (binários locais; manter só manifest*.json)
+/assets/jvx/art/**/*.png
+/assets/jvx/art/**/*.psd
+/assets/jvx/art/**/*.ora
+/assets/jvx/art/**/*.webp
+/assets/jvx/art/**/*.svg
