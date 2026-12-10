@@ -2,7 +2,7 @@
   "project_id": "CEMESC_20261210_NUTRI_BALANCA_3D",
   "repo_branch": "feat/cemesc-balanca-3d-20261210",
   "copy_id": "CEMESC_NUTRI_BALANCA_V03",
-  "asset_pack": "CEMESC_BALANCA_ASSETS_PRIVADOS.zip",
+  "asset_pack": "CEMESC_BALANCA_ASSETS_V2.zip",
   "visibility": "local-only; source GitHub HD public",
   "assets": [
     {
@@ -15,11 +15,11 @@
     },
     {
       "path": "assets/private/mateus_ferreira_retrato_fornecido.webp",
-      "origin_filename": "image.webp",
-      "sha256": "a8d6ab402e51c12055606af1479c4967a2c8c38300fea1e13b5667a4d2270e01",
-      "size_bytes": 7756,
-      "pixels": "430x765 RGB",
-      "status": "provided / do not change face / low-resolution"
+      "origin_filename": "MATEUS - NUTRICIONISTA.webp",
+      "sha256": "deabbb276ceb7ced13321cadc8da00814f9df56f61802f41543e5fa773e72a9e",
+      "size_bytes": 21200,
+      "pixels": "1080x1920 RGB",
+      "status": "newly supplied full-resolution original; facial identity MUST remain unchanged"
     },
     {
       "path": "assets/private/referencia_motor_apenas_estudo.mp4",
@@ -36,13 +36,22 @@
       "sha256": "b71990cf7cc3eb6404a5699140e3529917c5debc61856c10a0afdc1581994440",
       "size_bytes": 930705,
       "status": "internal evaluation only; not for final video"
+    },
+    {
+      "path": "assets/private/narracao_v03_fornecida_pendente_conferencia.mp3",
+      "origin_filename": "ElevenLabs_2026-12-10T16_38_56_Jonas - Dynamic, Lively, Friendly_pvc_s50_sim75_v4.mp3",
+      "sha256": "a579fca46c94f66d2a3cb3c880a3a1e76dee1c5b51166c71f365343a2e686353",
+      "size_bytes": 1319297,
+      "duration_sec": 81.3975,
+      "codec": "mp3",
+      "status": "user-supplied voice. Mandatory listen + word-for-word comparison with LOCKED V03; usage rights unverified. NOT automatically approved"
     }
   ],
   "missing": [
-    "approved narration audio of V03",
-    "verified anatomy downloads",
+    "independent listening and content alignment verification of supplied V03 narration",
+    "licensed and anatomy-approved 3D sources",
     "licensed sound effects/music",
-    "human medical review"
+    "human medical/nutrition review"
   ],
   "created_at": "2026-12-10"
 }

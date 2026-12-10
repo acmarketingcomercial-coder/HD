@@ -1,7 +1,7 @@
 # Estado, entregáveis e decisões
-APROVAÇÕES: narrativa V03 + direção 3D realista aprovada pelo usuário em 10/12/2026. Nenhum render, voz gravada ou fonte anatômica específica está automaticamente aprovado.
-ATIVOS: logotipo PNG oficial enviado nesta conversa; retrato fornecido previamente; referência audiovisual do motor 171,20 s, 720x1280, copyright de terceiros apenas como análise narrativa.
-AUSÊNCIAS: áudio de locução V03, credenciais de licenças premium, revisão de anatomia e médico/nutricionista; não preencher com ficção.
+APROVAÇÕES: narrativa V03 + direção 3D realista aprovada pelo usuário em 10/12/2026. Nenhum render ou fonte anatômica específica está automaticamente aprovado. MP3 de locução fornecido (81,3975s), mas correspondência literal ao roteiro e direitos ainda dependem de conferência.
+ATIVOS: logotipo PNG oficial enviado nesta conversa; novo retrato fornecido em 1080x1920; referência audiovisual do motor 171,20 s, 720x1280, copyright de terceiros apenas como análise narrativa.
+PENDÊNCIAS: escuta integral e comparação da locução enviada com a copy V03, direitos de voz, modelos anatômicos selecionados e licenciados, revisão de anatomia e nutricionista. Não preencher com ficção.
 ARQUIVOS FINAIS OBRIGATÓRIOS após produção no PC do usuário:
 outputs/CEMESC_Balanca_FULL_v01.mp4; outputs/CEMESC_Balanca_review_540p.mp4;
 outputs/CEMESC_Balanca_v01.srt; outputs/qa_report.md;

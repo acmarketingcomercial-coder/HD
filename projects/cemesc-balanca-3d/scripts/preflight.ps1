@@ -20,7 +20,6 @@ if (Get-Command git -ErrorAction SilentlyContinue) {
   git branch --show-current
 }
 if (Get-Command python -ErrorAction SilentlyContinue) { python scripts/verify_assets.py }
-if (Test-Path assets/private/narracao_v03_aprovada.wav) { Write-Host 'Narration WAV found; CONTENT and LICENSE still require checking.' }
-elseif (Test-Path assets/private/narracao_v03_aprovada.mp3) { Write-Host 'Narration MP3 found; CONTENT and LICENSE still require checking.' }
-else { Write-Warning 'No V03 narration found. Produce FULL draft/preview only; no publish-ready claim.' }
+if (Test-Path assets/private/narracao_v03_fornecida_pendente_conferencia.mp3) { Write-Host 'User-supplied narration found (81.3975s). MUST listen, compare literally with V03 copy and confirm voice licensing.' }
+else { Write-Warning 'Supplied V03 narration not found. Check V2 ZIP import. Do not claim final voice approved.' }
 Write-Host 'Preflight completed (warnings above are not automatic approvals).'

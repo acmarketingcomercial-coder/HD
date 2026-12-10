@@ -1,5 +1,5 @@
 # Motion Sound Design — construir narrativa auditiva
-Voz em português brasileiro, interpretação documental investigativa, tom adulto próximo. A voz é o eixo da montagem. Escutar integralmente com fones; audiometria numérica sozinha não valida inteligibilidade, emoção ou naturalidade. Não usar MP3 de outro cliente ou de outra campanha.
+Voz MP3 enviada pelo usuário: assets/private/narracao_v03_fornecida_pendente_conferencia.mp3 (duração 81,3975s; MD5 não necessário, hash SHA256 no manifest). Sua correspondência literal com o roteiro V03 e direitos de uso ainda NÃO foram verificados. Priorizar escuta e alinhamento sem alteração da copy. Voz em português brasileiro, interpretação documental investigativa, tom adulto próximo. A voz é o eixo da montagem. Escutar integralmente com fones; audiometria numérica sozinha não valida inteligibilidade, emoção ou naturalidade. Não usar MP3 de outro cliente ou de outra campanha.
 Trilha: instrumental discreta de descoberta, sem assustar, sem pop comercial e sem pico dramático de "terror médico"; deixar lacunas para conclusões. Mesma trilha pode mudar de textura por atos.
 Plano de eventos SONOROS (evidência em cues.csv com frame de entrada/saída, origem, licença, função):
 - A1: contato do pé/visor da balança + feedback digital sutil nos algarismos; não coin/cash register.
