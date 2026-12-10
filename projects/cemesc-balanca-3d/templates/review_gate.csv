@@ -1,0 +1,10 @@
+gate_id,gate,assignee,status,evidence_path,risk_or_blocker,approved_by,approved_at
+01,copy_literal,editor,PENDING,,,,
+02,logo_fidelity,art_director,PENDING,,,,
+03,face_fidelity,art_director,PENDING,,,,
+04,medical_anatomy,clinical_reviewer,PENDING,,,,
+05,medical_claims,nutrition_reviewer,PENDING,,,,
+06,assets_licensing,producer,PENDING,,,,
+07,voice_listening,producer,PENDING,,,,
+08,visual_mobile_qa,producer,PENDING,,,,
+09,final_acceptance,client,PENDING,,,,
