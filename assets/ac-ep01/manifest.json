@@ -1,0 +1,37 @@
+{
+  "project": "AC-EP01",
+  "repository": "acmarketingcomercial-coder/HD",
+  "branch": "feat/ac-ep01-venda-invisivel",
+  "status": "direction_approved_production_pending",
+  "assets": [
+    {
+      "path": "assets/ac-ep01/audio/narracao.mp3",
+      "original_filename": "ElevenLabs_2026-12-10T03_44_22_Arthur Carvalhais_ivc_s50_sim75_v4.mp3",
+      "sha256": "3360c06438e11a784395dd7bcc6304d305d6ef4ddc0e3cc8d4c6db8b3c4732ad",
+      "bytes": 1045534,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 64.287313,
+      "source": "user upload 2026-12-10",
+      "distribution": "local ZIP only, public repo",
+      "alignment": "pauses measured; lexical alignment pending"
+    },
+    {
+      "path": "assets/brand/logo/ac-marketing-oficial.png",
+      "status": "missing in inspected main; locate official local original; no fabricated replacement",
+      "distribution": "local only unless authorized"
+    }
+  ],
+  "generated_assets": [
+    "original modular phone, storefronts, map, interfaces, interior thumbnails",
+    "licensed or original sound design",
+    "cover and styleframes"
+  ],
+  "pending": [
+    "lexical alignment of narration",
+    "official AC logo",
+    "font and music/SFX licensing",
+    "render and QA"
+  ]
+}

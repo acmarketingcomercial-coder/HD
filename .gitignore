@@ -13,12 +13,15 @@ coverage/
 *.mp4
 *.mov
 *.zip
-# Áudios licenciados e aprovados podem ser incluídos em assets/ (ou Git LFS).
-# Não ignorar mp3/wav globalmente, pois são insumos necessários para sincronização.
-
 # JVX local production media (public repo)
 /assets/jvx/audio/
 /assets/jvx/brand/
 /assets/jvx/reference/
 /public/jvx/
+# AC EP01 local media (public repo)
+/assets/ac-ep01/audio/
+/assets/ac-ep01/brand/
+/assets/ac-ep01/reference/
+/assets/brand/logo/
+/public/ac-ep01/
 /out/
