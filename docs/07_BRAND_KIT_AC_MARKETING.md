@@ -1,16 +1,16 @@
 # BRAND KIT — AC MARKETING DIGITAL
 **Status: DIREÇÃO INICIAL, não manual oficial homologado.**
-**Fonte:** PNG da logomarca original fornecida na conversa em 2026-11-23. O binário ainda precisa ser colocado em `assets/brand/logo/ac-marketing-oficial.png` sem alterações.
+**Fonte vigente para AC-EP01:** logo oficial WebP enviada pelo usuário em 10/12/2026, incluída sem alterações no pacote local AC_EP01_HD_assets_v2.zip, em `assets/brand/logo/ac-marketing-oficial.webp`. A referência PNG de 23/11 é histórica.
 
 ## Fonte da verdade
 - A arte original é uma assinatura horizontal de marca: símbolo de foguete/traços dinâmicos vermelhos, monograma AC e texto MARKETING DIGITAL branco.
-- Formato do arquivo recebido: PNG RGBA com transparência, 500×200 px.
+- Formato vigente: WebP RGBA com transparência, 1080×1080 px; desenho horizontal dentro de uma tela quadrada transparente (limites alfa x128–943, y369–722, exclusivos).
 - NÃO redesenhar, reescrever lettering, rotacionar, distorcer, separar símbolo do nome, criar um lettering novo ou aplicar recolorações à logo enviada.
 - Com a tipografia branca, a logo precisa de fundos escuros ou contrastantes. Não a coloque sobre branco sem uma superfície de contraste.
 - A logo não deve aparecer o tempo todo; priorizar assinatura discreta no encerramento e raros detalhes quando fizer sentido.
-- Exigir arquivo oficial original no repositório ANTES da homologação de qualquer filme da marca. A referência enviada no ChatGPT não se transfere automaticamente ao Claude Code.
+- Exigir o arquivo oficial original no clone local ANTES da homologação. O pacote v2 já contém o original; não commitar o binário no repositório público.
 
-## Cores AMOSTRADAS do PNG — não equivalem a uma paleta oficial documentada
+## Cores AMOSTRADAS do PNG histórico — não equivalem a uma paleta oficial documentada
 | Papel | Cor | Status |
 | --- | --- | --- |
 | Vermelho predominante do símbolo | `#BD0D2B` | Amostrado da imagem |
@@ -35,7 +35,7 @@ Amostragem digital identifica cores presentes no arquivo, mas não valida HEX in
 - Não usar cases/depoimentos/métricas reais de clientes sem autorização.
 
 ## Checklist de importação do arquivo
-1. Importar PNG ORIGINAL em `assets/brand/logo/ac-marketing-oficial.png` (nome recomendado).
+1. Extrair WebP ORIGINAL em `assets/brand/logo/ac-marketing-oficial.webp` a partir do pacote v2; conferir manifesto do episódio.
 2. Validar dimensões, alfa, hash SHA-256, pixelização e contraste em fundo escuro. Não converter em vetor como se fosse arte oficial.
 3. Preencher `assets/brand/MANIFESTO.md` com origem, formato e status de aprovação.
 4. Atualizar qualquer `src/theme.ts` provisório com tokens de design *propostos* para prévias, aguardando aprovação humana.

@@ -18,9 +18,24 @@
       "alignment": "pauses measured; lexical alignment pending"
     },
     {
-      "path": "assets/brand/logo/ac-marketing-oficial.png",
-      "status": "missing in inspected main; locate official local original; no fabricated replacement",
-      "distribution": "local only unless authorized"
+      "path": "assets/brand/logo/ac-marketing-oficial.webp",
+      "original_filename": "Design sem nome.webp",
+      "status": "official logo supplied by user; packaged locally in v2",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1080,
+      "mode": "RGBA",
+      "alpha_bounds_xyxy": [
+        128,
+        369,
+        943,
+        722
+      ],
+      "bytes": 35888,
+      "sha256": "b512615f046d6bee790b69eae85b775796aaa3aa0594aec755867431a3af987d",
+      "source": "user upload 2026-12-10",
+      "distribution": "local ZIP v2 only; public repository",
+      "render_path": "public/ac-ep01/ac-marketing-oficial.webp"
     }
   ],
   "generated_assets": [
@@ -30,8 +45,9 @@
   ],
   "pending": [
     "lexical alignment of narration",
-    "official AC logo",
     "font and music/SFX licensing",
-    "render and QA"
-  ]
+    "render and QA",
+    "verify local extraction and logo legibility in render"
+  ],
+  "local_package": "AC_EP01_HD_assets_v2.zip"
 }
