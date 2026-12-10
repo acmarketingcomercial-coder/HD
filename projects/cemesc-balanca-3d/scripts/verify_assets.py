@@ -18,7 +18,7 @@ for item in manifest["assets"]:
     verified=h.hexdigest()==item["sha256"]
     print(f"{'OK' if verified else 'HASH-MISMATCH'}: {item['path']} | bytes={f.stat().st_size} | sha256={h.hexdigest()}")
     if not verified: errors+=1
-print("MISSING (expected input): narration V03 audio, if not yet supplied.")
+print("Voice supplied: check original V03 content by listening and word-for-word comparison; SHA256 integrity alone is not approval.") if (ROOT/"assets"/"private"/"narracao_v03_fornecida_pendente_conferencia.mp3").exists() else print("MISSING: user-supplied V03 narration. Recheck V2 ZIP extraction.")
 if errors:
     print(f"FAILED: {errors} input assets missing or mismatched")
     sys.exit(2)
