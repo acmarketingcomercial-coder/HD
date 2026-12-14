@@ -1,0 +1,61 @@
+{
+  "project": "ISABELA-BUMPER-08",
+  "repository": "acmarketingcomercial-coder/HD",
+  "production_branch": "feat/isabela-bumper-08",
+  "status": "direction_approved_production_pending",
+  "local_package": "ISABELA_BUMPER_08_HD_assets.zip",
+  "assets": [
+    {
+      "path": "assets/isabela-bumper-08/brand/AST-003_logo_fundo_transparente.webp",
+      "source": "user upload current conversation",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1080,
+      "mode": "RGBA",
+      "alpha_bounds_xyxy": [
+        115,
+        390,
+        987,
+        681
+      ],
+      "bytes": 65966,
+      "sha256": "97c177bf46079c879aa358144c886558d5f5dc0de939a6a8a09843420b8e76ea",
+      "distribution": "local ZIP only",
+      "role": "immutable official logo"
+    },
+    {
+      "path": "assets/isabela-bumper-08/reference/storyboard_aprovado.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2075095,
+      "sha256": "44a3ece5aaa073141d5b282ae8f4f26e3184a730d1502aa9e81a967e38e3052f",
+      "distribution": "local ZIP only",
+      "role": "approved conceptual reference; use official logo and palette instead of generated variations"
+    },
+    {
+      "path": "assets/brand/logo/ac-marketing-oficial.webp",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 35888,
+      "sha256": "b512615f046d6bee790b69eae85b775796aaa3aa0594aec755867431a3af987d",
+      "distribution": "prior local AC_EP01_HD_assets_v2.zip only; not included in current ZIP",
+      "status": "verify local availability",
+      "role": "official AC signature"
+    }
+  ],
+  "generated_assets": [
+    "shopping cart and grocery props",
+    "light/ribbon graphics",
+    "licensed or original instrumental and SFX",
+    "styleframes and preview"
+  ],
+  "pending": [
+    "AC logo availability in local clone",
+    "next client color",
+    "final aspect ratio confirmation against compilation",
+    "fonts and sound licensing",
+    "render and QA"
+  ]
+}

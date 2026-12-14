@@ -25,3 +25,9 @@ coverage/
 /assets/brand/logo/
 /public/ac-ep01/
 /out/
+# Isabela bumper local production media (public repo)
+/assets/isabela-bumper-08/brand/
+/assets/isabela-bumper-08/reference/
+/assets/isabela-bumper-08/audio/
+/assets/isabela-bumper-08/generated/
+/public/isabela-bumper-08/
