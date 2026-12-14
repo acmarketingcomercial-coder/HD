@@ -1,0 +1,20 @@
+{
+  "_comment": "Cue sheet derivado das constantes reais de timing.ts (não dos segundos aprox. do PRODUCAO.md). Lido por scripts/synth-isabela-audio.py (síntese) e pelos componentes de cena (SFX triggers). fps=30.",
+  "fps": 30,
+  "totalFrames": 240,
+  "bpm": 120,
+  "musicAccentFrames": [0, 30, 75, 90, 135, 210],
+  "sfx": [
+    {"id": "ribbon_swish_in", "startFrame": 0, "durationFrames": 7, "desc": "swish curto direcional da faixa amarela, L->R"},
+    {"id": "wheel_roll", "startFrame": 3, "durationFrames": 27, "desc": "rodagem metálica/borracha, cresce e some sem motor"},
+    {"id": "product_pass_1", "startFrame": 31, "durationFrames": 9, "desc": "swish aerodinâmico curto, 1a leva de produtos"},
+    {"id": "product_pass_2", "startFrame": 37, "durationFrames": 8, "desc": "swish aerodinâmico curto, 2a leva de produtos"},
+    {"id": "basket_contacts", "startFrame": 44, "durationFrames": 13, "desc": "2-3 contatos distintos leves (pão/fruta/embalagem), sem pancada forte"},
+    {"id": "brake", "startFrame": 58, "durationFrames": 7, "desc": "freada limpa, borracha/metal baixo, sem derrapagem"},
+    {"id": "logo_reveal_shine", "startFrame": 66, "durationFrames": 9, "desc": "shine/ascensão tonal curta sincronizada à revelação da logo"},
+    {"id": "typographic_snap_1", "startFrame": 75, "durationFrames": 4, "desc": "snap seco e preciso — entrada SERVINDO BEM"},
+    {"id": "typographic_snap_2", "startFrame": 88, "durationFrames": 5, "desc": "snap seco e preciso — entrada PARA SERVIR SEMPRE"},
+    {"id": "instagram_click", "startFrame": 136, "durationFrames": 4, "desc": "clique suave de entrada do handle"},
+    {"id": "final_whoosh", "startFrame": 210, "durationFrames": 23, "desc": "whoosh direcional com corpo e cauda curta, resolve antes do f239"}
+  ]
+}
