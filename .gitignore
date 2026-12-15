@@ -1,33 +1,7 @@
 node_modules/
-out/
-dist/
-build/
-.tmp/
 .cache/
-*.log
+.remotion/
+output/
 .env
 .env.*
 !.env.example
-.DS_Store
-coverage/
-*.mp4
-*.mov
-*.zip
-# JVX local production media (public repo)
-/assets/jvx/audio/
-/assets/jvx/brand/
-/assets/jvx/reference/
-/public/jvx/
-# AC EP01 local media (public repo)
-/assets/ac-ep01/audio/
-/assets/ac-ep01/brand/
-/assets/ac-ep01/reference/
-/assets/brand/logo/
-/public/ac-ep01/
-/out/
-# Isabela bumper local production media (public repo)
-/assets/isabela-bumper-08/brand/
-/assets/isabela-bumper-08/reference/
-/assets/isabela-bumper-08/audio/
-/assets/isabela-bumper-08/generated/
-/public/isabela-bumper-08/
